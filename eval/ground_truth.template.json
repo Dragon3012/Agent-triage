@@ -1,0 +1,12 @@
+{
+  "sample_malware_01.exe": {
+    "verdict": "malicious",
+    "iocs": ["http://example.invalid/c2", "192.0.2.10"],
+    "mitre": ["T1055", "T1071"]
+  },
+  "sample_benign_01.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  }
+}

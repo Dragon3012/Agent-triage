@@ -1,0 +1,112 @@
+{
+  "report": {
+    "sha256": "ac5f8339accc7601861390bd15660312262c31ff7061cfb478ce2dbfd9606f45",
+    "file_name": "variant_21.exe",
+    "file_size_bytes": 24576,
+    "verdict": "malicious",
+    "mode": "pipeline",
+    "confidence": 0.9,
+    "summary": "Tóm tắt ngắn gọn dựa trên bằng chứng công cụ",
+    "iocs": [
+      {
+        "value": "http://example.invalid/lab/beacon_21",
+        "category": "url",
+        "source_tool": "floss_tool",
+        "evidence": "floss_tool",
+        "verified": true
+      },
+      {
+        "value": "198.51.100.31",
+        "category": "ip",
+        "source_tool": "floss_tool",
+        "evidence": "floss_tool",
+        "verified": true
+      }
+    ],
+    "mitre_techniques": [],
+    "injection_flag": false,
+    "raw_hallucinations_dropped": 1,
+    "yara_rule": "rule Triage_ac5f8339ac {\n    meta:\n        description = \"Auto-generated per-file triage rule\"\n    strings:\n        $s0 = \"CMP198_SYNTH_FAMILY_ALPHA\" ascii wide\n        $s1 = \"MOCK_BEACON_CFG_TOKEN_v2\" ascii wide\n        $s2 = \"SYNTH_MUTEX_HUTECH_LAB_01\" ascii wide\n        $s3 = \"VariantID=21\" ascii wide\n    condition:\n        uint16(0) == 0x5A4D and filesize < 50KB and all of them\n}",
+    "yara_fpr_clean_set": 0,
+    "trace": [
+      {
+        "step": 1,
+        "thought": "Pipeline step",
+        "action": "pe_tool",
+        "action_input": {
+          "file_path": "C:\\Lab\\AgentTinh\\samples\\malware\\variant_21.exe"
+        },
+        "observation_summary": "imports=0, suspicious=0, anomalies=2"
+      },
+      {
+        "step": 2,
+        "thought": "Pipeline step",
+        "action": "die_tool",
+        "action_input": {
+          "file_path": "C:\\Lab\\AgentTinh\\samples\\malware\\variant_21.exe"
+        },
+        "observation_summary": "is_packed=False, detects=['Unknown']"
+      },
+      {
+        "step": 3,
+        "thought": "Pipeline step",
+        "action": "floss_tool",
+        "action_input": {
+          "file_path": "C:\\Lab\\AgentTinh\\samples\\malware\\variant_21.exe"
+        },
+        "observation_summary": "urls=1, ips=1, inj_blocked=0"
+      },
+      {
+        "step": 4,
+        "thought": "Pipeline step",
+        "action": "capa_tool",
+        "action_input": {
+          "file_path": "C:\\Lab\\AgentTinh\\samples\\malware\\variant_21.exe"
+        },
+        "observation_summary": "capabilities=0, attck=0"
+      },
+      {
+        "step": 5,
+        "thought": "Pipeline synthesis",
+        "action": "final_answer",
+        "action_input": {},
+        "observation_summary": "Hoan thanh"
+      }
+    ]
+  },
+  "dropped_hallucinations": {
+    "iocs": [
+      {
+        "value": "HKEY_CURRENT_USER\\Software\\LabMock\\Run",
+        "category": "registry",
+        "source_tool": "floss_tool",
+        "evidence": "floss_tool",
+        "verified": false
+      }
+    ],
+    "mitre": []
+  },
+  "yara_self_test": {
+    "valid_syntax": true,
+    "error": "",
+    "matches": [
+      {
+        "rule": "Triage_ac5f8339ac",
+        "file": "C:\\Lab\\AgentTinh\\samples\\malware\\variant_21.exe"
+      }
+    ]
+  },
+  "efficiency_metrics": {
+    "steps": 5,
+    "tools_called": [
+      "pe_tool",
+      "die_tool",
+      "floss_tool",
+      "capa_tool"
+    ],
+    "tool_errors": 0,
+    "total_elapsed_sec": 36.69,
+    "prompt_tokens": 990,
+    "completion_tokens": 224
+  }
+}

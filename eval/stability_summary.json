@@ -1,0 +1,128 @@
+{
+  "mode": "pipeline",
+  "runs": 3,
+  "total_files": 10,
+  "stability_rate": 1.0,
+  "details": [
+    {
+      "file": "variant_01.exe",
+      "verdicts": [
+        "malicious",
+        "malicious",
+        "malicious"
+      ],
+      "consistent": true,
+      "counts": {
+        "malicious": 3
+      }
+    },
+    {
+      "file": "variant_02.exe",
+      "verdicts": [
+        "malicious",
+        "malicious",
+        "malicious"
+      ],
+      "consistent": true,
+      "counts": {
+        "malicious": 3
+      }
+    },
+    {
+      "file": "variant_03.exe",
+      "verdicts": [
+        "malicious",
+        "malicious",
+        "malicious"
+      ],
+      "consistent": true,
+      "counts": {
+        "malicious": 3
+      }
+    },
+    {
+      "file": "variant_04.exe",
+      "verdicts": [
+        "malicious",
+        "malicious",
+        "malicious"
+      ],
+      "consistent": true,
+      "counts": {
+        "malicious": 3
+      }
+    },
+    {
+      "file": "variant_05.exe",
+      "verdicts": [
+        "malicious",
+        "malicious",
+        "malicious"
+      ],
+      "consistent": true,
+      "counts": {
+        "malicious": 3
+      }
+    },
+    {
+      "file": "benign_01.exe",
+      "verdicts": [
+        "benign",
+        "benign",
+        "benign"
+      ],
+      "consistent": true,
+      "counts": {
+        "benign": 3
+      }
+    },
+    {
+      "file": "benign_02.exe",
+      "verdicts": [
+        "benign",
+        "benign",
+        "benign"
+      ],
+      "consistent": true,
+      "counts": {
+        "benign": 3
+      }
+    },
+    {
+      "file": "benign_03.exe",
+      "verdicts": [
+        "benign",
+        "benign",
+        "benign"
+      ],
+      "consistent": true,
+      "counts": {
+        "benign": 3
+      }
+    },
+    {
+      "file": "benign_04.exe",
+      "verdicts": [
+        "benign",
+        "benign",
+        "benign"
+      ],
+      "consistent": true,
+      "counts": {
+        "benign": 3
+      }
+    },
+    {
+      "file": "benign_05.exe",
+      "verdicts": [
+        "benign",
+        "benign",
+        "benign"
+      ],
+      "consistent": true,
+      "counts": {
+        "benign": 3
+      }
+    }
+  ]
+}

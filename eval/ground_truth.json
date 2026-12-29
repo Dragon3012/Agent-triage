@@ -1,0 +1,422 @@
+{
+  "benign_01.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_02.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_03.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_04.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_05.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_06.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_07.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_08.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_09.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_10.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_11.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_12.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_13.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_14.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_15.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_16.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_17.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_18.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_19.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_20.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_21.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_22.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_23.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_24.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_25.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_26.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_27.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_28.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_29.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "benign_30.exe": {
+    "verdict": "benign",
+    "iocs": [],
+    "mitre": []
+  },
+  "variant_01.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_01",
+      "198.51.100.11",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_02.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_02",
+      "198.51.100.12",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_03.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_03",
+      "198.51.100.13",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_04.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_04",
+      "198.51.100.14",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_05.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_05",
+      "198.51.100.15",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_06.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_06",
+      "198.51.100.16",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_07.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_07",
+      "198.51.100.17",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_08.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_08",
+      "198.51.100.18",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_09.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_09",
+      "198.51.100.19",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_10.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_10",
+      "198.51.100.20",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_11.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_11",
+      "198.51.100.21",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_12.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_12",
+      "198.51.100.22",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_13.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_13",
+      "198.51.100.23",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_14.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_14",
+      "198.51.100.24",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_15.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_15",
+      "198.51.100.25",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_16.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_16",
+      "198.51.100.26",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_17.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_17",
+      "198.51.100.27",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_18.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_18",
+      "198.51.100.28",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_19.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_19",
+      "198.51.100.29",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_20.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_20",
+      "198.51.100.30",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_21.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_21",
+      "198.51.100.31",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_22.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_22",
+      "198.51.100.32",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_23.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_23",
+      "198.51.100.33",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_24.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_24",
+      "198.51.100.34",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_25.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_25",
+      "198.51.100.35",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_26.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_26",
+      "198.51.100.36",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_27.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_27",
+      "198.51.100.37",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_28.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_28",
+      "198.51.100.38",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_29.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_29",
+      "198.51.100.39",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  },
+  "variant_30.exe": {
+    "verdict": "malicious",
+    "iocs": [
+      "http://example.invalid/lab/beacon_30",
+      "198.51.100.40",
+      "HKEY_CURRENT_USER\\Software\\LabMock\\Run"
+    ],
+    "mitre": []
+  }
+}
